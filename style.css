@@ -1,0 +1,456 @@
+
+/* =================================
+   AYMAN - PERSONAL PORTFOLIO
+   OLD MONEY LUXURY THEME
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body {
+    background: #f7f5f0;
+    color: #171515;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* HEADER */
+
+.main-header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: rgba(247, 245, 240, 0.94);
+    backdrop-filter: blur(12px);
+}
+
+.brand {
+    color: #171515;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.main-header nav {
+    display: flex;
+    gap: 28px;
+}
+
+.main-header nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.main-header nav a:hover {
+    color: #781e32;
+}
+
+.header-label {
+    color: #781e32;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* ALL FIVE SECTIONS */
+
+.portfolio-section {
+    min-height: 100vh;
+    width: 100%;
+    padding: 150px 10% 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    overflow: hidden;
+}
+
+.eyebrow {
+    color: #781e32;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.portfolio-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 90px);
+    font-weight: 400;
+    line-height: 1.12;
+}
+
+.portfolio-section h1 em {
+    color: #781e32;
+    font-weight: 400;
+}
+
+.section-number {
+    position: absolute;
+    right: 7%;
+    bottom: 35px;
+    color: #781e32;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* HOME */
+
+.home-section {
+    background: #f7f5f0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 620px;
+}
+
+.hero-text h2 {
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.hero-text > p:not(.eyebrow) {
+    max-width: 450px;
+    color: #716b66;
+    line-height: 2;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 25px;
+    background: #781e32;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #171515;
+    transform: translateY(-3px);
+}
+
+/* HOME VISUAL */
+
+.hero-visual {
+    text-align: center;
+}
+
+.visual-circle {
+    width: 280px;
+    height: 350px;
+    background: #e8dfd7;
+    border-radius: 150px 150px 10px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d9c9c0;
+}
+
+.visual-circle span {
+    font-family: 'Playfair Display', serif;
+    color: #781e32;
+    font-size: 130px;
+    font-style: italic;
+}
+
+.hero-visual p {
+    margin-top: 18px;
+    color: #781e32;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: #eeeae3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-description p {
+    color: #655f5b;
+    font-size: 14px;
+    line-height: 2.1;
+    margin-bottom: 22px;
+}
+
+/* PROFESSIONAL */
+
+.professional-section {
+    background: #f7f5f0;
+    gap: 45px;
+}
+
+.section-heading {
+    max-width: 750px;
+}
+
+.professional-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.info-card {
+    padding: 30px 20px;
+    min-height: 200px;
+    border: 1px solid #ded7ce;
+    background: #fbfaf7;
+    transition: 0.4s;
+}
+
+.info-card:hover {
+    background: #781e32;
+    color: white;
+    transform: translateY(-7px);
+}
+
+.info-card span {
+    color: #781e32;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.info-card:hover span {
+    color: #f4dfe3;
+}
+
+.info-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 23px;
+    margin: 35px 0 15px;
+}
+
+.info-card p {
+    color: #77716b;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.info-card:hover p {
+    color: white;
+}
+
+/* CREATIVE WORLD */
+
+.creative-section {
+    background: #eeeae3;
+    gap: 45px;
+}
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.interest-item {
+    min-height: 180px;
+    background: #781e32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    transition: 0.4s;
+}
+
+.interest-item:nth-child(even) {
+    background: #292323;
+}
+
+.interest-item:hover {
+    transform: translateY(-8px);
+}
+
+.creative-note {
+    color: #716b66;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: #f7f5f0;
+    align-items: center;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 800px;
+}
+
+.contact-content > p:not(.eyebrow) {
+    color: #716b66;
+    line-height: 2;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.social-link {
+    display: inline-block;
+    margin: 35px 0 0 20px;
+    color: #781e32;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171515;
+    color: white;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+footer span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #d5c6c0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .header-label {
+        display: none;
+    }
+
+    .main-header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .main-header nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .portfolio-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .home-section {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+    .hero-visual {
+        display: none;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .professional-grid,
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .main-header {
+        padding: 15px 5%;
+    }
+
+    .main-header nav {
+        gap: 12px;
+    }
+
+    .main-header nav a {
+        font-size: 10px;
+    }
+
+    .portfolio-section {
+        padding: 155px 7% 85px;
+    }
+
+    .portfolio-section h1 {
+        font-size: 48px;
+    }
+
+    .professional-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        min-height: 150px;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .interest-item {
+        min-height: 130px;
+        font-size: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+/* SMOOTH REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
